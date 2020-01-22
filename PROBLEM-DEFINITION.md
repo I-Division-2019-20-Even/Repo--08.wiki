@@ -15,5 +15,13 @@ Decathlon Hubli is introducing a new gaming arena for novice players. It needs a
 |8|Should he machine run on battery or electricity|it should run on electricity|Objective|
 |9|what distance should the ball travel when launched?|10 meters|Constraint|
 
+## IDENTIFYING CONSTRAINTS
+|1)|the time gap between two consecutive launches should be 20 seconds|
+|2)|the speed range of the ball should be 40 to80km\hr|
+|3)|the elevation angle should be 55 degrees|
+|4)|the launcher should hold 5 balls at a time|
+|5)|the manufacturing cost of the machine should be less than 3000rs|  
+|6)|the distance travelled by the ball should be 10meters|
+
 ## PROBLEM DEFINATION
 To design a semi automatic ball launching machine which is able to launch tennis balls wit a time gap of 20 seconds. the machine should be portable and user friendly. the machine should not exceed the volume of 2 cubic feet and the machine should have the capacity to hold 5 balls. The budget to build the machine should be able to work for 3 hours continuously, and should alert the user when there are no more balls left to be launched
