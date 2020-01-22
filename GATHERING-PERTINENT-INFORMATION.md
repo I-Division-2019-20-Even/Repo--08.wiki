@@ -13,6 +13,6 @@
 |7.|Should the launcher spin the ball before launching?| no|objective|
 |8.|What should be the time gap between 2 consecutive launches?|20 seconds|constraint|
 |9.|The machine should run on battery or electricity?|It should run on electricity|objective|
-|10.|What are the features expected?|*It should give an indication that there are no more balls left to be launched.*It should launch the ball.*It should have an basket which holds all the balls before launching.| Function
+|10.|What are the features expected?|*It should give an indication that there are no more balls left to be launched.  *It should launch the ball.   *It should have an basket which holds all the balls before launching.| Function
 |11.| What distance should the ball cover when it is launched?|10 meters| Constraint|
 
