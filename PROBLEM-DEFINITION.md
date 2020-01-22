@@ -16,6 +16,8 @@ Decathlon Hubli is introducing a new gaming arena for novice players. It needs a
 |9|what distance should the ball travel when launched?|10 meters|Constraint|
 
 ## IDENTIFYING CONSTRAINTS
+|SR NO|CONSTRAINTS|
+|-----|-----------|
 |1)|the time gap between two consecutive launches should be 20 seconds|
 |2)|the speed range of the ball should be 40 to80km\hr|
 |3)|the elevation angle should be 55 degrees|
