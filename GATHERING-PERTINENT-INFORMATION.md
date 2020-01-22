@@ -1,1 +1,7 @@
-Welcome to the Repo--08 wiki!
+# GATHERING PERTINENT INFORMATION
+## BALL LAUNCHER
+### REQUIRED TABLE
+
+QUESTION|ANSWER|DATE
+|----|----|----|
+
