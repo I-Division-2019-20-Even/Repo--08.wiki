@@ -8,7 +8,9 @@ Decathlon Hubli is introducing a new gaming arena for novice players. It needs a
 |1|what should be the manufacturing cost of the prouct|Try to make it below 300rs|constraint|
 |2|What kind of a ball should it work for|Tennis ball|Objective|
 |3|Should the machine be fixed or portable|It should be portable|Objective|
-  
+|4|What should be the speed at which the ball is launched|40-120km\hr|Constraints|
+|5|what should be the elevation degree of the launcher|55 degrees|Constraint|
+|6| what should be the number of balls the launcher can hold before launching|5|Constraint| 
 
 ## PROBLEM DEFINATION
 To design a semi automatic ball launching machine which is able to launch tennis balls wit a time gap of 20 seconds. the machine should be portable and user friendly. the machine should not exceed the volume of 2 cubic feet and the machine should have the capacity to hold 5 balls. The budget to build the machine should be able to work for 3 hours continuously, and should alert the user when there are no more balls left to be launched
