@@ -7,3 +7,4 @@ entertainment and sports training, with calibration being able to be used to mak
 difficult shot for training. The device uses a two-axis rotation, allowing it to aim up/down and
 left/right. The device uses a microprocessor to calculate aim based on position of target and knowledge
 about the strength of the firing mechanism.
+![image](https://user-images.githubusercontent.com/60090487/72990005-65b7c880-3e15-11ea-902a-56ee50a75c9b.png)
