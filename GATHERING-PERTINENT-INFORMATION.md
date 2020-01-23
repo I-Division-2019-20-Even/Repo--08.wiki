@@ -11,3 +11,7 @@ about the strength of the firing mechanism.
 ![image](https://user-images.githubusercontent.com/60090487/72990005-65b7c880-3e15-11ea-902a-56ee50a75c9b.png)
 
 ![image](https://user-images.githubusercontent.com/60090487/72990291-e971b500-3e15-11ea-9564-f884ef1651a0.png)
+
+## LINKS
+https://www.youtube.com/watch?v=NLtWWr0Za5U&feature=youtu.be
+https://www.youtube.com/watch?v=Z9wKFOkhogw
