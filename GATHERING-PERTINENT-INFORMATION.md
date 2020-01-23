@@ -12,6 +12,53 @@ about the strength of the firing mechanism.
 
 ![image](https://user-images.githubusercontent.com/60090487/72990291-e971b500-3e15-11ea-9564-f884ef1651a0.png)
 
+## What kind of information sources are to be searched ?
+
+[Tennis Ball Launcher](http://eprints.utem.edu.my/13891/1/cdr_09750-24_Pages.pdf)
+
+[Tennis Ball Machine](https://www.ertheo.com/blog/en/tennis-ball-machine/)
+
+## What are the existing solutions to the problem ?
+1. Pneumatics Ball Launcher
+
+Pneumatics launcher basically uses compressed air to throw the tennis ball.
+The air is compressed using compressor and stored in a chamber. The pressure of this
+compressed air is very important to ensure good trajectory of tennis ball. This is
+because the initial velocity of the ball depending on the compressed air pressure.
+While the tennis ball is stored in a tube and this tube’s elevation angles can be
+adjusted to get certain types of trajectory mechanisms. The elevation angles can be
+set manually or automatically using electronic system.
+This pneumatic launcher can produce spin ball trajectory by installing adaptor
+at the end of the outlet tube. This adaptor slowing down one side of the ball and
+makes the ball rotates at required axis. The adaptor needs to be relocated about the
+tube’s axis to get different types of ball spins such as top spin, back spin and slice
+ball. However, the spin velocity cannot be set separately as it depends on the initial
+velocity of the throwing ball. 
+
+Usually the pneumatics launcher is powered by 230/110 V mains voltage.
+The advantages of pneumatics launcher are high durability, reliability and resistance
+to various weather conditions. 
+
+2 Mechanical Ball Launcher
+
+Mechanical ball launcher basically uses two counters rotating rollers or
+wheels to throw the tennis ball. These wheels are usually powered by electrical
+motors to rotate. The initial velocity of the ball depends on the rotating velocity of
+the wheels. The wheels have small opening between them where they affect the
+incoming ball. The tennis ball coming from ball feeder is then squeezed under
+tremendous speed and pressure exerted by the wheels. Then the tennis ball is
+launched via immense speed and pressure of the wheels.
+The heading and elevation angles can be changed by yawing (move wheels
+left and right) and pitching (move wheels up and down) its launching mechanisms.
+Spin ball trajectory can be performed by this machine by altering the rotating speeds
+of both wheels. If the upper wheel is spinning faster than lower wheel, it will produce
+top spin ball. While if the lower rotating wheel is spinning faster than upper wheel,
+the ball ejects with back spin.
+Usually mechanical launcher is powered by accumulators as it can be used at
+courts with no electrical supply or in case of its malfunction.
+
+[[Source](http://eprints.utem.edu.my/13891/1/cdr_09750-24_Pages.pdf)]
+
 ## LINKS
 https://www.youtube.com/watch?v=NLtWWr0Za5U&feature=youtu.be
 https://www.youtube.com/watch?v=Z9wKFOkhogw
