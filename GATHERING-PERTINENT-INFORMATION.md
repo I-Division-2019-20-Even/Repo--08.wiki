@@ -69,3 +69,9 @@ https://www.ertheo.com/blog/en/tennis-ball-machine/
 1)The Thrower Mechanism
 The thrower mechamnism is functioned to throw the tennis ball while the machine operates.The majority of tennis ball launcher machines on the market operate using counter-rotating wheels. When the machine is turned on an electric fan draws in outside air which is then pushed into the canister. To protect the fan motor from debris the air passes through a slab of foam as well as a screen barrier.
 
+2)Ball Launcher Mechanism
+When the launcher is powered on, an electric fan pulls air from the outside into the canister. The air flows through a piece of foam and protective screen. These protect the fan motor from debris. The air then flows upward through the hopper.
+
+## COMPONENTS BEING USED
+https://electronics.howstuffworks.com/gadgets/other-gadgets/tennis-ball-launcher-pictures.htm
+
