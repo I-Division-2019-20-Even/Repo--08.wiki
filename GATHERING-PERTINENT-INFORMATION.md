@@ -74,7 +74,7 @@ When the launcher is powered on, an electric fan pulls air from the outside into
 
 ## COMPONENTS BEING USED
 SL.NO.|COMPONENT|REQUIREMENT
-|---|---------------|---------|
+|---|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 1|Angle Bars|The angle bars that have been cut are joined together using bolts and nuts to
 produce the body frame of the tennis ball machine.
 
