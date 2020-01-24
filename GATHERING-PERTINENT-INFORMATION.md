@@ -62,7 +62,7 @@ courts with no electrical supply or in case of its malfunction.
 ## LINKS
 1) https://www.youtube.com/watch?v=NLtWWr0Za5U&feature=youtu.be
 2) https://www.youtube.com/watch?v=Z9wKFOkhogw
-https://www.ertheo.com/blog/en/tennis-ball-machine/
+3)https://www.ertheo.com/blog/en/tennis-ball-machine/
 
 ## MECHANISMS INVOLVED
 
@@ -83,7 +83,8 @@ SL.NO.|COMPONENT|REQUIREMENT
 |6|12 V Battery|The motor starter is connected to the 12V battery using set of wires.|
 |7|Ball Storage|This is required for the storage of balls.|
 |8|Elevation angle adjustor|This is required in order to adjust the angle at which the ball needs to be launched.|
-|9|Launcher tube|
+|9|Launcher tube|It is one of the main component required for the launching of the ball from the machine.|
+|10|Spring|It helps in the launching of the ball through the launcher tube.|
 
 ## MARKET ZONES
 1)INDIAMART
