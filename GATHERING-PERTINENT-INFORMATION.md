@@ -73,5 +73,17 @@ The thrower mechamnism is functioned to throw the tennis ball while the machine 
 When the launcher is powered on, an electric fan pulls air from the outside into the canister. The air flows through a piece of foam and protective screen. These protect the fan motor from debris. The air then flows upward through the hopper.
 
 ## COMPONENTS BEING USED
-https://electronics.howstuffworks.com/gadgets/other-gadgets/tennis-ball-launcher-pictures.htm
+SL.NO.|COMPONENT|REQUIREMENT
+|---|---------------|---------|
+1|Angle Bars|The angle bars that have been cut are joined together using bolts and nuts to
+produce the body frame of the tennis ball machine.
+
+## MARKET ZONES
+1)INDIAMART
+(https://www.indiamart.com/tk-engineering-works/tennis-ball-making-machine.html)
+2)AMAZON
+3)FLIPKART
+4)EXPORTERSINDIA.COM
+(https://www.exportersindia.com/indian-suppliers/tennis-ball-machine.htm)
+
 
