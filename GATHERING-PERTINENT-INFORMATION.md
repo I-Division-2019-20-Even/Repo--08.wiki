@@ -74,9 +74,16 @@ When the launcher is powered on, an electric fan pulls air from the outside into
 
 ## COMPONENTS BEING USED
 SL.NO.|COMPONENT|REQUIREMENT
-|---|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|1|Angle Bars|The angle bars that have been cut are joined together using bolts and nuts to
-produce the body frame of the tennis ball machine.|
+|---|---------------|----------------------------------------------------------------|
+|1|Angle Bars|The angle bars that have been cut are joined together using bolts and nuts to produce the body frame of the tennis ball machine.|
+|2|Plywoods|The plywood is drilled and screwed to the machine body frame|
+|3|Wooden Block|Then a wooden block is measured and cut according to specified dimension.This wooden block is used as a holder to grip the motor starter.|
+|4|Starter motor|Motor is required in order to enhance the working of the ball launching machine.|
+|5|Aluminium rods and lather|Then the aluminum rods and rollers that have been lathe are joined and screwed together with rollers to produce the rotating rollers assembly.|
+|6|12 V Battery|The motor starter is connected to the 12V battery using set of wires.|
+|7|Ball Storage|This is required for the storage of balls.|
+|8|Elevation angle adjustor|This is required in order to adjust the angle at which the ball needs to be launched.|
+|9|Launcher tube|
 
 ## MARKET ZONES
 1)INDIAMART
