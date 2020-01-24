@@ -62,3 +62,7 @@ courts with no electrical supply or in case of its malfunction.
 ## LINKS
 https://www.youtube.com/watch?v=NLtWWr0Za5U&feature=youtu.be
 https://www.youtube.com/watch?v=Z9wKFOkhogw
+https://www.ertheo.com/blog/en/tennis-ball-machine/
+
+## CERTAIN FEATURES
+
