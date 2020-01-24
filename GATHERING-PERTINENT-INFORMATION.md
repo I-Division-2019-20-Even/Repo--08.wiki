@@ -60,10 +60,12 @@ courts with no electrical supply or in case of its malfunction.
 [[Source](http://eprints.utem.edu.my/13891/1/cdr_09750-24_Pages.pdf)]
 
 ## LINKS
-https://www.youtube.com/watch?v=NLtWWr0Za5U&feature=youtu.be
-https://www.youtube.com/watch?v=Z9wKFOkhogw
+1) https://www.youtube.com/watch?v=NLtWWr0Za5U&feature=youtu.be
+2) https://www.youtube.com/watch?v=Z9wKFOkhogw
 https://www.ertheo.com/blog/en/tennis-ball-machine/
-https://www.instructables.com/id/How-To-Make-a-Ball-Launcher/
 
-## CERTAIN FEATURES
+## MECHANISMS INVOLVED
+
+1)The Thrower Mechanism
+The thrower mechamnism is functioned to throw the tennis ball while the machine operates.The majority of tennis ball launcher machines on the market operate using counter-rotating wheels. When the machine is turned on an electric fan draws in outside air which is then pushed into the canister. To protect the fan motor from debris the air passes through a slab of foam as well as a screen barrier.
 
