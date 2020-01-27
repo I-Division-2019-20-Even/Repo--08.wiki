@@ -18,6 +18,12 @@ about the strength of the firing mechanism.
 
 [Tennis Ball Machine](https://www.ertheo.com/blog/en/tennis-ball-machine/)
 
+[YouTube video Part 1](https://www.instructables.com/id/How-To-Make-a-Ball-Launcher/)
+
+[YouTube Video Part 2](https://www.youtube.com/watch?v=YubwWqucVcI)
+
+[Information](https://patents.google.com/patent/US4086903)
+
 ## What are the existing solutions to the problem ?
 1. Pneumatics Ball Launcher
 
