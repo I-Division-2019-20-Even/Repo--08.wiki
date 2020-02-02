@@ -1,6 +1,40 @@
 ## CHART-1
-|SR NO|STORAGE UNIT|LAUNCHING UNIT|INTERFACE UNIT|
-|-----|------------|--------------|--------------|
-| 1|To hold the ball|Push the ball up the launching apparatus|Beep when the balls are over|
-| 2|sense the ball|Launch the ball|Beep before the ball is launched|
-| 3|Dispense the ball|             | 
+### Establishing the functions 
+|SL NO.|FUNCTIONS|
+|------|---------|
+| 1|To hold the ball|
+| 2|To launch the ball|
+| 3|To indicate when there are no more balls left|
+| 4|To launch the ball at fixed speed|
+| 5|To launch the ball to a particular distance|
+| 6|To launch the ball at a particular angle|
+| 7|To withstand the weight of the balls|
+| 8|To apply enough force to launch a ball|
+| 9|Spring should return back to launching position after each launch|
+| 10|Portable and user-friendly|
+
+## CHART-2
+### FUNCTION TREE
+|Hold the ball|Launch the ball|Indication|
+|-------------|---------------|----------|
+|To sense how many balls are there |Sense when to launch the ball |Beep when the balls are over|
+|Dispense the ball into launcher tube|Push the ball up to the launching apparatus|Beep before each ball is launched|
+|Grip the ball such that it does not slip off|To launch at particular speed|Beep after ball is launched|
+||Take only one ball at a time to the launching apparatus||
+||To Launch the ball at a particular angle||
+||To Launch to a particular distance||
+||To launch each ball after a pre-set time gap ||
+
+## FUNCTION CLUSTERING
+Sub-systems :-
+
+1.Ball Holding Unit
+
+2.Ball Launching Unit
+
+3.Indication unit
+
+## CHART-3
+### MORPHOLOGICAL CHART
+
+
