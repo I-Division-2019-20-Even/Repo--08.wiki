@@ -42,4 +42,6 @@ Sub-systems :-
 |To launch the ball|Spring|Air-powered|Hydraulic-powered||
 |What will power the product |Battery|Electricity|Solar|Fuel|
 |Outer casing of the product|Cardboard|Plywood|Steel Angle bars||
+|Indicators|LED|Buzzers|||
+
 
