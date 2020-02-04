@@ -32,7 +32,7 @@ Sub-systems :-
 |---------|-------|-------|-------|-------|
 |To hold the ball|Funnel shaped|Cylindrical shaped|Basket shaped|Bowl shaped|
 |To launch the ball|Spring|Air-pressure|Hydraulic-powered||
-|What will power the product |Battery|Electricity|Solar|Fuel|
+|On what factor will the product function |Battery|Electricity|Solar|Fuel|
 |Outer casing of the product|Cardboard|Plywood|Steel Angle bars||
 |Indicators|LED|Buzzers|||
 
