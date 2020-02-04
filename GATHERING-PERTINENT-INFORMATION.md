@@ -12,6 +12,8 @@ about the strength of the firing mechanism.
 
 ![image](https://user-images.githubusercontent.com/60090487/72990291-e971b500-3e15-11ea-9564-f884ef1651a0.png)
 
+![image](https://i.ytimg.com/vi/mnuEiVvtbk8/maxresdefault.jpg)
+
 https://i.ytimg.com/vi/mnuEiVvtbk8/maxresdefault.jpg
 
 ## What kind of information sources are to be searched ?
