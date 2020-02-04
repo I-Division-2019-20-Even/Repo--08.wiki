@@ -41,8 +41,26 @@
 
 
 ## JUSTIFICATIONS
+### DESIGN IDEA 1
 |objectives|Score given|justification|
 |----------|-----------|-------------|
 |Mechanism involved|  10      ||
+
+
+### DESIGN IDEA 2
+|objectives|Score given|justification|
+|----------|-----------|-------------|
+|Mechanism involved|  10      ||
+
+### DESIGN IDEA 3
+|objectives|Score given|justification|
+|----------|-----------|-------------|
+|Mechanism involved|  10      ||
+
+### DESIGN IDEA 4
+|objectives|Score given|justification|
+|----------|-----------|-------------|
+|Mechanism involved|  10      ||
+
 
 
