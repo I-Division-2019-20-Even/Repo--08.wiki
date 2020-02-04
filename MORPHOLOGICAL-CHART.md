@@ -30,8 +30,8 @@ Sub-systems :-
 ### MORPHOLOGICAL CHART
 |FUNCTIONS|MEANS 1|MEANS 2|MEANS 3|MEANS 4|
 |---------|-------|-------|-------|-------|
-|To hold the ball|Funnel shaped|Cylindrical shaped|Basket shaped|Bowl|
-|To launch the ball|Spring|Air-powered|Hydraulic-powered||
+|To hold the ball|Funnel shaped|Cylindrical shaped|Basket shaped|Bowl shaped|
+|To launch the ball|Spring|Air-pressure|Hydraulic-powered||
 |What will power the product |Battery|Electricity|Solar|Fuel|
 |Outer casing of the product|Cardboard|Plywood|Steel Angle bars||
 |Indicators|LED|Buzzers|||
