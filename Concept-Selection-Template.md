@@ -1,1 +1,16 @@
 ## DESIGNS 
+### Design A
+
+(![WhatsApp Image 2020-02-04 at 8 04 08 PM](https://user-images.githubusercontent.com/60072981/73759345-d9e95900-4791-11ea-916e-587ecc569c0a.jpeg))
+
+### Design B
+
+(![WhatsApp Image 2020-02-04 at 8 04 07 PM (1)](https://user-images.githubusercontent.com/60072981/73759528-17e67d00-4792-11ea-804f-6b34fee98571.jpeg))
+
+### Design C
+
+(![WhatsApp Image 2020-02-04 at 8 04 07 PM](https://user-images.githubusercontent.com/60072981/73759781-6dbb2500-4792-11ea-87fd-d5974d6c2126.jpeg))
+
+### Design D
+
+(![WhatsApp Image 2020-02-04 at 8 04 06 PM](https://user-images.githubusercontent.com/60072981/73759911-9f33f080-4792-11ea-83b8-1d333bd00932.jpeg))
