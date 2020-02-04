@@ -44,8 +44,8 @@
 ### DESIGN IDEA 1
 |objectives|Score given|justification|
 |----------|-----------|-------------|
-|Mechanism involved|  10      ||
-|Type of ball      |    5     ||
+|Mechanism involved|        ||
+|Type of ball      |         ||
 |Portability       |         ||
 |Cost              |         ||
 |Use of standard parts|      ||
@@ -54,8 +54,8 @@
 ### DESIGN IDEA 2
 |objectives|Score given|justification|
 |----------|-----------|-------------|
-|Mechanism involved|  10      ||
-|Type of ball      |    5     ||
+|Mechanism involved|        ||
+|Type of ball      |         ||
 |Portability       |         ||
 |Cost              |         ||
 |Use of standard parts|      ||
@@ -63,7 +63,7 @@
 |objectives|Score given|justification|
 |----------|-----------|-------------|
 |Mechanism involved|        ||
-|Type of ball      |    5     ||
+|Type of ball      |         ||
 |Portability       |         ||
 |Cost              |         ||
 |Use of standard parts|      ||
@@ -72,7 +72,7 @@
 |objectives|Score given|justification|
 |----------|-----------|-------------|
 |Mechanism involved|       ||
-|Type of ball      |    5     ||
+|Type of ball      |        ||
 |Portability       |         ||
 |Cost              |         ||
 |Use of standard parts|      ||
