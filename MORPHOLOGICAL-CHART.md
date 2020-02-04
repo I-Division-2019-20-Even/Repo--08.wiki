@@ -15,6 +15,7 @@
 
 ## CHART-2
 ### FUNCTION TREE
+![image](https://user-images.githubusercontent.com/60090487/73765870-2b4a1600-479b-11ea-95b8-235db32209c6.png)
 |Hold the ball|Launch the ball|Indication|
 |-------------|---------------|----------|
 |To sense how many balls are there |Sense when to launch the ball |Beep when the balls are over|
