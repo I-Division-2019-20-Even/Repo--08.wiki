@@ -27,8 +27,8 @@
 ## PUGH CHART
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
-|type of ball|       |             |             |             |             |
-
+|Type of ball|       |             |             |             |             |
+|Portability|        |           ||||
 BEST CONCEPT DESIGN IS DESIGN 
 
 
