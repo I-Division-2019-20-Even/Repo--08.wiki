@@ -22,8 +22,11 @@
 ## WEIGHTAGES OF STATED OBECTIVES
 |Ojectives|Weightages|
 |---------|----------|
-|||
-
+|Mechanism involved|  10      |
+|Type of ball      |    5     |
+|Portability       |      7   |
+|Cost              |   7      |
+|Use of standard parts|5      |
 ## PUGH CHART
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------        |--------- |----------|-------------|-------------|-------------|
