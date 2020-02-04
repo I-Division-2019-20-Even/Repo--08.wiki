@@ -44,38 +44,39 @@
 ### DESIGN IDEA 1
 |Objectives|Score given|Justification|
 |----------|-----------|-------------|
-|Mechanism involved|        ||
-|Type of ball      |         ||
-|Portability       |         ||
-|Cost              |         ||
-|Use of standard parts|      ||
+|Mechanism involved|   +    ||
+|Type of ball      |   ++   ||
+|Portability       |   0    ||
+|Cost              |   --   ||
+|Use of standard parts|  ++  ||
 
 
 ### DESIGN IDEA 2
 |Objectives|Score given|Justification|
 |----------|-----------|-------------|
-|Mechanism involved|        ||
-|Type of ball      |         ||
-|Portability       |         ||
-|Cost              |         ||
-|Use of standard parts|      ||
+|Mechanism involved| Datum    ||
+|Type of ball      |   Datum      ||
+|Portability       |   Datum      ||
+|Cost              |   Datum      ||
+|Use of standard parts|  Datum    ||
+
 ### DESIGN IDEA 3
 |Objectives|Score given|Justification|
 |----------|-----------|-------------|
-|Mechanism involved|        ||
-|Type of ball      |         ||
-|Portability       |         ||
-|Cost              |         ||
-|Use of standard parts|      ||
+|Mechanism involved|    ++    ||
+|Type of ball      |     +   ||
+|Portability       |     +   ||
+|Cost              |     +    ||
+|Use of standard parts|   +   ||
 
 ### DESIGN IDEA 4
 |Objectives|Score given|Justification|
 |----------|-----------|-------------|
-|Mechanism involved|       ||
-|Type of ball      |        ||
-|Portability       |         ||
-|Cost              |         ||
-|Use of standard parts|      ||
+|Mechanism involved|    -   ||
+|Type of ball      |    ++   ||
+|Portability       |    -     ||
+|Cost              |     0    ||
+|Use of standard parts|    +  ||
 
 
 
