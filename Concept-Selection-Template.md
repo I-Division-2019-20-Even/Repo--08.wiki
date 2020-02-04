@@ -29,6 +29,8 @@
 |----------|---------|-------------|-------------|-------------|-------------|
 |Type of ball|       |             |             |             |             |
 |Portability|        |           ||||
+|Cost||||||
+|Use of standard parts||||||
 BEST CONCEPT DESIGN IS DESIGN 
 
 
