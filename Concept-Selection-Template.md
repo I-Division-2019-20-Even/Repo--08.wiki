@@ -42,7 +42,7 @@
 
 ## JUSTIFICATIONS
 ### DESIGN IDEA 1
-|objectives|Score given|justification|
+|Objectives|Score given|Justification|
 |----------|-----------|-------------|
 |Mechanism involved|        ||
 |Type of ball      |         ||
@@ -52,7 +52,7 @@
 
 
 ### DESIGN IDEA 2
-|objectives|Score given|justification|
+|Objectives|Score given|Justification|
 |----------|-----------|-------------|
 |Mechanism involved|        ||
 |Type of ball      |         ||
@@ -60,7 +60,7 @@
 |Cost              |         ||
 |Use of standard parts|      ||
 ### DESIGN IDEA 3
-|objectives|Score given|justification|
+|Objectives|Score given|Justification|
 |----------|-----------|-------------|
 |Mechanism involved|        ||
 |Type of ball      |         ||
@@ -69,7 +69,7 @@
 |Use of standard parts|      ||
 
 ### DESIGN IDEA 4
-|objectives|Score given|justification|
+|Objectives|Score given|Justification|
 |----------|-----------|-------------|
 |Mechanism involved|       ||
 |Type of ball      |        ||
