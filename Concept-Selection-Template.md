@@ -14,3 +14,23 @@
 ### Design D
 
 ![WhatsApp Image 2020-02-04 at 8 04 06 PM](https://user-images.githubusercontent.com/60072981/73759911-9f33f080-4792-11ea-83b8-1d333bd00932.jpeg)
+
+
+
+## OBJECTIVES
+
+## WEIGHTAGES OF STATED OBECTIVES
+|Ojectives|Weightages|
+|---------|----------|
+|||
+
+## PUGH CHART
+|Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
+|----------|---------|-------------|-------------|-------------|-------------|
+
+
+BEST CONCEPT DESIGN IS DESIGN 
+
+
+## JUSTIFICATIONS
+
