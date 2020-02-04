@@ -31,7 +31,9 @@
 |Portability|        |           ||||
 |Cost||||||
 |Use of standard parts||||||
-BEST CONCEPT DESIGN IS DESIGN 
+|+ SCORE||||||
+|- SCORE||||||
+|TOTAL||||||
 
 
 ## JUSTIFICATIONS
