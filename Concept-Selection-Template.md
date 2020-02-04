@@ -27,11 +27,11 @@
 ## PUGH CHART
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------        |--------- |----------|-------------|-------------|-------------|
-|Mechanism involved|  10      |   ++       |     Datum         |     ++        |  -           |
-|Type of ball      |    5     |          |     Datum         |             |             |
-|Portability       |      7   |          |     Datum         |             |             |
-|Cost              |   7      |          |     Datum         |             |             |
-|Use of standard parts|5      |          |     Datum         |             |             |
+|Mechanism involved|  10      |   +       |     Datum         |     ++        |  -           |
+|Type of ball      |    5     |    ++     |     Datum         |    +         |    ++         |
+|Portability       |      7   |     0     |     Datum         |      ++       |      -       |
+|Cost              |   7      |    --      |     Datum         |   ++          |    0         |
+|Use of standard parts|5      |  ++        |     Datum         |    ++         |     +       |
 |+ SCORE           |          |          |     Datum         |             |             |
 |- SCORE           |          |          |     Datum         |             |             |
 |TOTAL             |          |          |     Datum         |             |             |
