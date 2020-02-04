@@ -29,12 +29,12 @@
 |----------        |--------- |----------|-------------|-------------|-------------|
 |Mechanism involved|  10      |   +       |     Datum         |     ++        |  -           |
 |Type of ball      |    5     |    ++     |     Datum         |    +         |    ++         |
-|Portability       |      7   |     0     |     Datum         |      ++       |      -       |
-|Cost              |   7      |    --      |     Datum         |   ++          |    0         |
-|Use of standard parts|5      |  ++        |     Datum         |    ++         |     +       |
-|+ SCORE           |          |          |     Datum         |             |             |
-|- SCORE           |          |          |     Datum         |             |             |
-|TOTAL             |          |          |     Datum         |             |             |
+|Portability       |      7   |     0     |     Datum         |      +      |      -       |
+|Cost              |   7      |    --      |     Datum         |   +          |    0         |
+|Use of standard parts|5      |  ++        |     Datum         |    +         |     +       |
+|+ SCORE           |          |   30       |     Datum         |      44      |     15        |
+|- SCORE           |          |   14       |     Datum         |     0        |     17        |
+|TOTAL             |          |     16     |     Datum         |     44       |       -2      |
 
 
 ## JUSTIFICATIONS
