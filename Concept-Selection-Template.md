@@ -45,22 +45,26 @@
 |objectives|Score given|justification|
 |----------|-----------|-------------|
 |Mechanism involved|  10      ||
+|Type of ball      |    5     ||
 
 
 ### DESIGN IDEA 2
 |objectives|Score given|justification|
 |----------|-----------|-------------|
 |Mechanism involved|  10      ||
+|Type of ball      |    5     ||
 
 ### DESIGN IDEA 3
 |objectives|Score given|justification|
 |----------|-----------|-------------|
-|Mechanism involved|  10      ||
+|Mechanism involved|        ||
+|Type of ball      |    5     ||
 
 ### DESIGN IDEA 4
 |objectives|Score given|justification|
 |----------|-----------|-------------|
-|Mechanism involved|  10      ||
+|Mechanism involved|       ||
+|Type of ball      |    5     ||
 
 
 
