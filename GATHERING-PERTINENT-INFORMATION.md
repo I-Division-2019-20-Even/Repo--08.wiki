@@ -84,7 +84,7 @@ The thrower mechamnism is functioned to throw the tennis ball while the machine 
 2)Ball Launcher Mechanism
 When the launcher is powered on, an electric fan pulls air from the outside into the canister. The air flows through a piece of foam and protective screen. These protect the fan motor from debris. The air then flows upward through the hopper.
 
-3)## Rack and pinion mechanism
+3) Rack and pinion mechanism
 The rack and pinion type steering mechanism consists of a pinion attached to the tip of the steering shaft on which the steering wheel is mounted. The pinion is meshed with a rack so that the movement of the handle rotates the pinion which in turn moves the rack sideways.
 
 ## COMPONENTS BEING USED
@@ -100,6 +100,7 @@ SL.NO.|COMPONENT|REQUIREMENT
 |8|Elevation angle adjustor|This is required in order to adjust the angle at which the ball needs to be launched.|
 |9|Launcher tube|It is one of the main component required for the launching of the ball from the machine.|
 |10|Spring|It helps in the launching of the ball through the launcher tube.|
+|11|Rack and pinion|Rotational motion applied to the pinion effects the rack to move relative to the pinion, thus converting the rotational motion of the pinion into linear motion
 
 ## MARKET ZONES
 1)INDIAMART
