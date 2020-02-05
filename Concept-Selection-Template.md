@@ -42,6 +42,7 @@
 |+ SCORE           |          |   30       |     Datum         |      44      |     15        |
 |- SCORE           |          |   14       |     Datum         |     0        |     22        |
 |TOTAL             |          |     16     |     Datum         |     44       |       -7      |
+THE BEST CONCEPT SELECTED IS DESIGN IDEA - 3
 
 
 ## JUSTIFICATIONS
