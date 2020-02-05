@@ -47,8 +47,8 @@
 |Mechanism involved|   +    |The feeder mechanism involves less complexity when compared to that of the mechanism involved in datum.|
 |Type of ball      |   ++   |We can launch various kinds of balls using this design.|
 |Portability       |   0    ||
-|Cost              |   --   |It machineries includes aren't cost effective.|
-|Use of standard parts|  ++  ||
+|Cost              |   --   |It machineries included aren't cost effective.|
+|Use of standard parts|  ++  |The parts involved are easily available when compared to that of datum.|
 
 
 ### DESIGN IDEA 2
