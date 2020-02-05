@@ -110,6 +110,7 @@ SL.NO.|COMPONENT|REQUIREMENT
 |8|Launcher tube|It is one of the main component required for the launching of the ball from the machine.|
 |9|Spring|It helps in the launching of the ball through the launcher tube.|
 |10|Rack and pinion|Rotational motion applied to the pinion effects the rack to move relative to the pinion, thus converting the rotational motion of the pinion into linear motion
+|11|High Tension Rubber band|To create tension in order to launch the ball.|
 
 ## MARKET ZONES
 1)INDIAMART
