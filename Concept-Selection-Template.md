@@ -31,23 +31,23 @@
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------        |--------- |----------|-------------|-------------|-------------|
 |Mechanism involved|  10      |   +       |     Datum         |     ++        |  -           |
-|Type of ball      |    5     |    ++     |     Datum         |    +         |    ++         |
+|Type of ball      |    5     |    ++     |     Datum         |    +         |    -         |
 |Portability       |      7   |     0     |     Datum         |      +      |      -       |
 |Cost              |   7      |    --      |     Datum         |   +          |    0         |
 |Use of standard parts|5      |  ++        |     Datum         |    +         |     +       |
 |+ SCORE           |          |   30       |     Datum         |      44      |     15        |
-|- SCORE           |          |   14       |     Datum         |     0        |     17        |
-|TOTAL             |          |     16     |     Datum         |     44       |       -2      |
+|- SCORE           |          |   14       |     Datum         |     0        |     22        |
+|TOTAL             |          |     16     |     Datum         |     44       |       -7      |
 
 
 ## JUSTIFICATIONS
 ### DESIGN IDEA 1
 |Objectives|Score given|Justification|
 |----------|-----------|-------------|
-|Mechanism involved|   +    ||
-|Type of ball      |   ++   ||
+|Mechanism involved|   +    |The feeder mechanism involves less complexity when compared to that of the mechanism involved in datum.|
+|Type of ball      |   ++   |We can launch various kinds of balls using this design.|
 |Portability       |   0    ||
-|Cost              |   --   ||
+|Cost              |   --   |It machineries includes aren't cost effective.|
 |Use of standard parts|  ++  ||
 
 
@@ -63,20 +63,20 @@
 ### DESIGN IDEA 3
 |Objectives|Score given|Justification|
 |----------|-----------|-------------|
-|Mechanism involved|    ++    ||
-|Type of ball      |     +   ||
-|Portability       |     +   ||
-|Cost              |     +    ||
-|Use of standard parts|   +   ||
+|Mechanism involved|    ++    |The rack and pinion mechanism involved in this design simplifies the working of the model when compared to that of the mechanism involved in the datum.|
+|Type of ball      |     +   |This model can launch various kinds of balls.|
+|Portability       |     +   |The model has good portability when compared to that of the datum. |
+|Cost              |     +    |It is cost effective in comparison with datum.|
+|Use of standard parts|   +   |The required parts of this model are easily available thus making it cost effective.|
 
 ### DESIGN IDEA 4
 |Objectives|Score given|Justification|
 |----------|-----------|-------------|
-|Mechanism involved|    -   ||
-|Type of ball      |    ++   ||
-|Portability       |    -     ||
+|Mechanism involved|    -   |The mechanism involved is not that effective when compare to the mechanism involved in datum.|
+|Type of ball      |    -   |One cannot launch various kind of balls using this technique.|
+|Portability       |    -     |It has less portability when compared to that of datum.|
 |Cost              |     0    ||
-|Use of standard parts|    +  ||
+|Use of standard parts|    +  |The parts involved in this model are easily available thus making it cost effective.|
 
 
 
