@@ -87,6 +87,10 @@ When the launcher is powered on, an electric fan pulls air from the outside into
 3) Rack and pinion mechanism
 The rack and pinion type steering mechanism consists of a pinion attached to the tip of the steering shaft on which the steering wheel is mounted. The pinion is meshed with a rack so that the movement of the handle rotates the pinion which in turn moves the rack sideways.
 
+4)The Feeder Mechanism
+Ball feeder mechanism in tennis ball machine is the one mechanism that supplied or transfers the tennis ball to the launcher mechanism. The feeder mechanism will make the tennis ball pass through the mechanism from the ball
+storage.This is to make sure that the ball passes through the ball launcher easily and orderly manner without any problem such as the tennis ball is stuck from going to the ball launcher. 
+
 ## COMPONENTS BEING USED
 SL.NO.|COMPONENT|REQUIREMENT
 |---|---------------|----------------------------------------------------------------|
