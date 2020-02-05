@@ -15,6 +15,7 @@ about the strength of the firing mechanism.
 ![image](https://i.ytimg.com/vi/mnuEiVvtbk8/maxresdefault.jpg)
 
 https://i.ytimg.com/vi/mnuEiVvtbk8/maxresdefault.jpg
+![LOL](https://user-images.githubusercontent.com/60090487/73808225-30d44a00-47f5-11ea-8194-d2219b91d797.png)
 
 ## What kind of information sources are to be searched ?
 
@@ -27,10 +28,8 @@ https://i.ytimg.com/vi/mnuEiVvtbk8/maxresdefault.jpg
 [YouTube Video Part 2](https://www.youtube.com/watch?v=YubwWqucVcI)
 
 [Information](https://patents.google.com/patent/US4086903)
-![LOL](https://user-images.githubusercontent.com/60090487/73808225-30d44a00-47f5-11ea-8194-d2219b91d797.png)
-![LOL](https://user-images.githubusercontent.com/60090487/73808225-30d44a00-47f5-11ea-8194-d2219b91d797.png)
-![LOL](https://user-images.githubusercontent.com/60090487/73808225-30d44a00-47f5-11ea-8194-d2219b91d797.png)
-![LOL](https://user-images.githubusercontent.com/60090487/73808225-30d44a00-47f5-11ea-8194-d2219b91d797.png)
+
+
 
 
 ## What are the existing solutions to the problem ?
