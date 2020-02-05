@@ -71,6 +71,9 @@ courts with no electrical supply or in case of its malfunction.
 
 [[Source](http://eprints.utem.edu.my/13891/1/cdr_09750-24_Pages.pdf)]
 
+3.Rack and Pinion method:The rack-and-pinion gearset does two things: It converts the rotational motion of the steering wheel into the linear motion needed to turn the wheels. It provides a gear reduction, making it easier to turn the wheels.
+
+
 ## LINKS
 1) https://www.youtube.com/watch?v=NLtWWr0Za5U&feature=youtu.be
 
